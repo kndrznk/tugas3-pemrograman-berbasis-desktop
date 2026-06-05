@@ -1,0 +1,8 @@
+
+=== STRUK PESANAN ===
+Nasi Goreng 	- Rp20000.0
+Es Jeruk 	- Rp5000.0
+Diskon 10.10 	- Diskon: 10.0%
+---------------------
+Subtotal: Rp25000.0
+Total Bayar: Rp22500.0
